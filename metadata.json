@@ -1,0 +1,6 @@
+{
+  "name": "Customer Support Ticket Triage System",
+  "description": "AI-powered customer support ticket triage platform using Gemini AI, Python FastAPI, Pydantic validation, SQLite storage, and Chart.js analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
